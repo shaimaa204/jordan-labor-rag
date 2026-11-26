@@ -2,7 +2,9 @@
 
 Ask questions about the Jordanian Labor Law in Arabic (Modern Standard or Jordanian dialect) and get grounded answers that **cite the exact article number**.
 
-> Status: 🚧 work in progress. Results table below is filled in after evaluation.
+![Demo: a dialect question about overtime pay is rewritten into formal Arabic, answered with a citation to Article 59, and the retrieved articles are shown](docs/demo.gif)
+
+*A Jordanian-dialect question ("شو نسبة أجر الساعة الإضافية؟") is rewritten into formal legal Arabic, answered from the law with a citation to Article 59, and the retrieved articles are shown with the retriever that found them.*
 
 ## Why this project
 Arabic legal text is hard for search: spelling variants (أ/ا, ة/ه), diacritics, and users asking in dialect ("شو بصير إذا...") while the law is written in formal Arabic. This project tackles that with Arabic-aware preprocessing, hybrid retrieval, and a measurable evaluation.
@@ -93,6 +95,13 @@ python app.py
 
 Run tests: `python -m pytest -q`
 
+### Optional: deploy to Hugging Face Spaces
+```cmd
+hf auth login
+python -m scripts.deploy_space
+```
+Note: Gradio Spaces on Hugging Face now require a PRO subscription. The script stores the LLM key as a Space secret, never as a file.
+
 ## Project structure
 ```
 rag/
@@ -116,7 +125,7 @@ app.py          Gradio web demo
 - [x] Measure query rewriting impact → dialect-only rewriting (MRR 0.827)
 - [ ] Answer evaluation: faithfulness & citation accuracy (LLM-as-judge)
 - [ ] Reranker ablation
-- [ ] Deploy on Hugging Face Spaces
+- [x] Demo recording in the README; one-command Hugging Face Spaces deploy script
 
 ## Data
 The law text (`data/raw/jordan_labor_law.pdf`) is the public consolidated *Labour Law No. 8 of 1996 and its amendments*, as published by the Jordanian government. Check the official source for the latest amendments.
