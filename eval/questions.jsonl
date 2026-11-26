@@ -1,0 +1,55 @@
+{"id": 1, "question": "كم مدة الإجازة السنوية للعامل؟", "expected_articles": [61], "style": "msa"}
+{"id": 2, "question": "قديش إجازتي السنوية إذا صرلي 6 سنين بنفس الشركة؟", "expected_articles": [61], "style": "dialect"}
+{"id": 3, "question": "هل يجوز تقسيم الإجازة السنوية على أكثر من مرة؟", "expected_articles": [62], "style": "msa"}
+{"id": 4, "question": "تركت الشغل وما أخذت إجازتي السنوية، بستاهل مصاري عنها؟", "expected_articles": [63], "style": "dialect"}
+{"id": 5, "question": "هل يجوز أن أتنازل عن إجازتي السنوية لصاحب العمل؟", "expected_articles": [64], "style": "msa"}
+{"id": 6, "question": "كم يوم إجازة مرضية مدفوعة بالسنة؟", "expected_articles": [65], "style": "msa"}
+{"id": 7, "question": "إذا كنت نايم بالمستشفى بتزيد الإجازة المرضية؟", "expected_articles": [65], "style": "dialect"}
+{"id": 8, "question": "هل يحق للعامل إجازة مدفوعة لأداء فريضة الحج؟", "expected_articles": [66], "style": "msa"}
+{"id": 9, "question": "ما هي مدة إجازة الأمومة للمرأة العاملة؟", "expected_articles": [70], "style": "msa"}
+{"id": 10, "question": "بعد ما أرجع من إجازة الولادة، بيحقلي ساعة رضاعة؟", "expected_articles": [71], "style": "dialect"}
+{"id": 11, "question": "هل تستطيع الأم أخذ إجازة بدون أجر للتفرغ لتربية أطفالها؟", "expected_articles": [67], "style": "msa"}
+{"id": 12, "question": "متى يلزم صاحب العمل بتوفير حضانة لأطفال العاملات؟", "expected_articles": [72], "style": "msa"}
+{"id": 13, "question": "جوزي رح يشتغل برا الأردن، بقدر آخذ إجازة بدون راتب عشان أروح معه؟", "expected_articles": [68], "style": "dialect"}
+{"id": 14, "question": "هل يجوز فصل الموظفة الحامل؟", "expected_articles": [27], "style": "msa"}
+{"id": 15, "question": "بقدر المدير يفنشني وأنا بإجازة مرضية؟", "expected_articles": [27], "style": "dialect"}
+{"id": 16, "question": "كم ساعة عمل مسموحة في اليوم والأسبوع؟", "expected_articles": [56], "style": "msa"}
+{"id": 17, "question": "شو نسبة أجر الساعة الإضافية؟", "expected_articles": [59], "style": "dialect"}
+{"id": 18, "question": "كم أجر العامل إذا اشتغل يوم العطلة الرسمية أو العيد؟", "expected_articles": [59], "style": "msa"}
+{"id": 19, "question": "متى يجوز لصاحب العمل تشغيل العامل ساعات إضافية دون موافقته؟", "expected_articles": [57], "style": "msa"}
+{"id": 20, "question": "هل للعامل الحق في عطلة أسبوعية؟", "expected_articles": [60], "style": "msa"}
+{"id": 21, "question": "قديش لازم أعطي إشعار قبل ما أستقيل؟", "expected_articles": [23], "style": "dialect"}
+{"id": 22, "question": "ما هي مدة الإشعار لإنهاء عقد العمل غير محدد المدة؟", "expected_articles": [23], "style": "msa"}
+{"id": 23, "question": "متى يجوز لصاحب العمل فصل العامل دون إشعار؟", "expected_articles": [28], "style": "msa"}
+{"id": 24, "question": "إذا المدير ضربني أو أهانني، بقدر أترك الشغل بدون إشعار وآخذ حقوقي؟", "expected_articles": [29], "style": "dialect"}
+{"id": 25, "question": "ما هي الحالات التي ينتهي فيها عقد العمل؟", "expected_articles": [21], "style": "msa"}
+{"id": 26, "question": "انفصلت فصل تعسفي، شو التعويض اللي بستاهله؟", "expected_articles": [25], "style": "dialect"}
+{"id": 27, "question": "هل يجوز فصل العامل لأنه قدم شكوى ضد صاحب العمل؟", "expected_articles": [24], "style": "msa"}
+{"id": 28, "question": "ماذا يحدث إذا أنهى صاحب العمل عقد العمل محدد المدة قبل انتهائه؟", "expected_articles": [26], "style": "msa"}
+{"id": 29, "question": "الشركة بدها تقلص عدد الموظفين بسبب وضعها الاقتصادي، شو الإجراءات؟", "expected_articles": [31], "style": "dialect"}
+{"id": 30, "question": "كيف تحسب مكافأة نهاية الخدمة للعامل غير المشمول بالضمان الاجتماعي؟", "expected_articles": [32], "style": "msa"}
+{"id": 31, "question": "هل يحق للعامل الحصول على شهادة خدمة عند انتهاء عمله؟", "expected_articles": [30], "style": "msa"}
+{"id": 32, "question": "قديش أقصى مدة لفترة التجربة؟", "expected_articles": [35], "style": "dialect"}
+{"id": 33, "question": "إذا توفي العامل، لمن تؤول حقوقه؟", "expected_articles": [34], "style": "msa"}
+{"id": 34, "question": "الشركة انباعت لصاحب جديد، بضل عقدي ساري؟", "expected_articles": [16], "style": "dialect"}
+{"id": 35, "question": "هل يجوز لصاحب العمل نقلي لعمل يختلف عن المتفق عليه في العقد؟", "expected_articles": [17], "style": "msa"}
+{"id": 36, "question": "بقدروا يجبروني أشتغل بمدينة ثانية بعيدة عن بيتي؟", "expected_articles": [18], "style": "dialect"}
+{"id": 37, "question": "ما هي واجبات العامل تجاه صاحب العمل؟", "expected_articles": [19], "style": "msa"}
+{"id": 38, "question": "خلال كم يوم يجب دفع الأجر بعد استحقاقه؟", "expected_articles": [46], "style": "msa"}
+{"id": 39, "question": "صاحب الشغل خصم من راتبي، إمتى بيحقله يخصم؟", "expected_articles": [47], "style": "dialect"}
+{"id": 40, "question": "إذا كسرت معدات الشركة بالغلط، بقدروا يقتطعوا ثمنها من راتبي؟", "expected_articles": [49], "style": "dialect"}
+{"id": 41, "question": "من يحدد الحد الأدنى للأجور في الأردن؟", "expected_articles": [52], "style": "msa"}
+{"id": 42, "question": "ما عقوبة صاحب العمل الذي يدفع أجراً أقل من الحد الأدنى؟", "expected_articles": [53], "style": "msa"}
+{"id": 43, "question": "إذا توقف العمل مؤقتاً لسبب خارج عن إرادة صاحب العمل، هل يستحق العامل أجره؟", "expected_articles": [50], "style": "msa"}
+{"id": 44, "question": "ما هو الحد الأدنى لسن تشغيل الأحداث؟", "expected_articles": [73], "style": "msa"}
+{"id": 45, "question": "ابن أخوي عمره 16 سنة، كم ساعة مسموحله يشتغل؟", "expected_articles": [75], "style": "dialect"}
+{"id": 46, "question": "هل يجوز استخدام عامل غير أردني دون موافقة الوزارة؟", "expected_articles": [12], "style": "msa"}
+{"id": 47, "question": "ما هي نسبة العمال ذوي الإعاقة التي يجب على صاحب العمل تشغيلها؟", "expected_articles": [13], "style": "msa"}
+{"id": 48, "question": "خلال كم سنة لازم أرفع قضية للمطالبة بأجور الساعات الإضافية؟", "expected_articles": [138], "style": "dialect"}
+{"id": 49, "question": "ما هي المحكمة المختصة بالنظر في نزاعات العمل الفردية؟", "expected_articles": [137], "style": "msa"}
+{"id": 50, "question": "متى يمنع على العمال الإضراب؟", "expected_articles": [134], "style": "msa"}
+{"id": 51, "question": "ما هو الحد الأدنى لعدد العمال لتأسيس نقابة؟", "expected_articles": [98], "style": "msa"}
+{"id": 52, "question": "انصبت بالشغل، خلال قديش لازم أطالب بالتعويض؟", "expected_articles": [93], "style": "dialect"}
+{"id": 53, "question": "على أي أساس يحسب تعويض إصابة العمل؟", "expected_articles": [91], "style": "msa"}
+{"id": 54, "question": "متى يجب على صاحب العمل وضع نظام داخلي لتنظيم العمل؟", "expected_articles": [55], "style": "msa"}
+{"id": 55, "question": "شو بتحكي المادة 61؟", "expected_articles": [61], "style": "dialect"}
