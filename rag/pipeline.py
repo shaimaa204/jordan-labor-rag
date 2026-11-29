@@ -1,12 +1,16 @@
 """Rewrite -> retrieve -> generate, with timing so we can report latency."""
+import logging
 import time
 from dataclasses import dataclass
 
-from .config import Settings, settings as default_settings
-from .generate import DISCLAIMER, Generator
 from .arabic import looks_dialect
+from .config import Settings
+from .config import settings as default_settings
+from .generate import DISCLAIMER, Generator
 from .retrieve import Hit, HybridRetriever
 from .rewrite import QueryRewriter
+
+log = logging.getLogger(__name__)
 
 
 @dataclass
@@ -39,8 +43,10 @@ class RAGPipeline:
         if self.rewriter and (not self.s.rewrite_dialect_only or looks_dialect(question)):
             try:
                 rewritten = self.rewriter.rewrite(question)
-            except Exception:
-                rewritten = None  # retrieval still works with the original question
+            except Exception as exc:  # any LLM/network error: keep going without the rewrite
+                log.warning("Query rewrite failed (%s: %s); searching with the original question only",
+                            type(exc).__name__, exc)
+                rewritten = None
         t1 = time.perf_counter()
         hits = self.retriever.search(
             question, k=k or self.s.top_k, mode=mode, dense_weight=self.s.dense_weight,
