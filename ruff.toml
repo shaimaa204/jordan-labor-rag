@@ -1,0 +1,7 @@
+line-length = 120
+target-version = "py312"
+
+[lint]
+select = ["E", "F", "W", "B", "I"]
+# Long lines are mostly LLM prompt text; wrapping them adds noise without making them clearer.
+ignore = ["E501"]

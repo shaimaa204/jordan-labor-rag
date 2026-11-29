@@ -1,8 +1,11 @@
-numpy>=1.26
-rank_bm25>=0.2.2
-pymupdf>=1.24
-sentence-transformers>=3.0
-openai>=1.40
-python-dotenv>=1.0
-gradio>=4.40
-pytest>=8.0
+# Exact versions tested together (python -m pytest -q passes with these).
+# For a smaller CPU-only install:
+#   pip install --extra-index-url https://download.pytorch.org/whl/cpu -r requirements.txt
+numpy==2.5.5
+rank_bm25==0.2.2
+pymupdf==2.2
+sentence-transformers==6.3.0
+openai==3.60.0
+python-dotenv==1.2.4
+gradio==6.32.0
+pytest==9.2.0
