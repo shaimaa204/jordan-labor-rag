@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 from rag.config import settings
-from rag.retrieve import MODES, HybridRetriever
+from rag.retrieve import HybridRetriever
 
 KS = (1, 3, 5)
 
@@ -60,7 +60,7 @@ def main():
                     help="also test LLM query rewriting (needs LLM_API_KEY; cached in eval/rewrite_cache.json)")
     args = ap.parse_args()
 
-    questions = [json.loads(l) for l in Path(args.questions).read_text(encoding="utf-8").splitlines() if l.strip()]
+    questions = [json.loads(line) for line in Path(args.questions).read_text(encoding="utf-8").splitlines() if line.strip()]
     retriever = HybridRetriever(settings.index_dir, rrf_k=settings.rrf_k)
     rewrites = None
     if args.rewrite:
@@ -105,7 +105,7 @@ def main():
     if styles:
         best_label = max(all_results, key=lambda m: all_results[m]["mrr"])
         best_mode, best_w, best_rw, best_rww = next(
-            (m, w, rw, rww) for l, m, w, rw, rww in runs if l == best_label)
+            (m, w, rw, rww) for lbl, m, w, rw, rww in runs if lbl == best_label)
         print(f"\nBy question style ({best_label}):")
         for s in styles:
             sub = [q for q in questions if q.get("style") == s]

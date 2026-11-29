@@ -103,7 +103,7 @@ class HybridRetriever:
         if self.reranker and hits:
             candidates = hits[: max(k * 3, 15)]
             scores = self.reranker.predict([(query, passage_text(h.chunk)) for h in candidates])
-            for h, s in zip(candidates, scores):
+            for h, s in zip(candidates, scores, strict=True):
                 h.score = float(s)
             hits = sorted(candidates, key=lambda h: h.score, reverse=True)
 

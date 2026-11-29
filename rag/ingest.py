@@ -9,6 +9,7 @@ import re
 import unicodedata
 from collections import Counter
 from dataclasses import asdict, dataclass
+from itertools import pairwise
 from pathlib import Path
 
 from .arabic import to_western_digits
@@ -60,10 +61,10 @@ def fix_arabic_pdf_text(text: str) -> str:
     bigrams: Counter = Counter()
     for line in lines:
         w = _AR_WORD.findall(line)
-        bigrams.update(zip(w, w[1:]))
+        bigrams.update(pairwise(w))
 
     def direction(words: list[str]) -> int:
-        return sum(bigrams[(a, b)] - bigrams[(b, a)] for a, b in zip(words, words[1:]))
+        return sum(bigrams[(a, b)] - bigrams[(b, a)] for a, b in pairwise(words))
 
     fixed = []
     for line in lines:
