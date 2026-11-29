@@ -13,7 +13,7 @@ Arabic legal text is hard for search: spelling variants (أ/ا, ة/ه), diacriti
 
 ```
             ┌──────────────┐
- Law PDF ──►│  Ingestion   │  split by article (المادة N), keep chapter metadata,
+ Law PDF ──►│  Ingestion   │  split by article (المادة N), keep chapter metadata*,
             └──────┬───────┘  split long articles with overlap
                    ▼
         ┌──────────┴──────────┐
@@ -30,6 +30,8 @@ Arabic legal text is hard for search: spelling variants (أ/ا, ة/ه), diacriti
            │ LLM (Groq)  │  answer only from context, cite [المادة N],
            └─────────────┘  refuse when the answer isn't in the law
 ```
+
+\* Chapter headings (الفصل ...) are attached to each article when the source text has them. The bundled consolidated PDF has none, so its chunks carry the article number only.
 
 ## Key design decisions
 | Decision | Why |
@@ -93,7 +95,20 @@ python -m eval.run_retrieval_eval --questions eval\questions.jsonl
 python app.py
 ```
 
-Run tests: `python -m pytest -q`
+### Tests
+
+```cmd
+python -m pytest -q
+```
+
+23 tests, no model download or API key needed:
+- **Real law PDF:** all 142 articles are found once and in order, known article titles survive the PDF repair, every evaluation label points to a real article, and BM25 finds the right articles.
+- **Arabic processing:** normalization, tokenization, article splitting, reversed-line repair.
+- **Retrieval:** weighted RRF, the explicit-article boost, multi-query fusion, BM25 fallback when there are no embeddings.
+- **Evaluation:** Hit@k and MRR on a hand-checked example.
+- **Pipeline:** dialect-only rewriting, and a failed rewrite is logged while the question is still answered.
+
+GitHub Actions runs `ruff check .` and the tests on every push and pull request.
 
 ### Optional: deploy to Hugging Face Spaces
 ```cmd
@@ -111,8 +126,9 @@ rag/
   retrieve.py   hybrid retriever (RRF, article boost, reranker)
   generate.py   grounded answer generation with citations
   pipeline.py   retrieve -> generate, with latency timing
-scripts/        build_index, ask (CLI)
+scripts/        build_index, ask (CLI), deploy_space
 eval/           retrieval evaluation (Hit@k, MRR)
+tests/          pytest suite (no model or API key needed)
 app.py          Gradio web demo
 ```
 
